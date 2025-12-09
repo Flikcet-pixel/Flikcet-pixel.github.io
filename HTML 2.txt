@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<style>
+        h1 {
+            color: yellow;
+            background-color: blue;
+        }
+        h2 {
+            color: white;
+            background-color: brown;
+        }
+        h3 {
+            color: black;
+            background-color: pink;
+        }
+		</style>
+	</head>
+	<body>
+
+		<h1>Overskrift nivå 1</h1>
+		<h2>Overskrift nivå 2</h2>
+		<h3>Overskrift nivå 3</h3>
+
+	</body>
+</html>
